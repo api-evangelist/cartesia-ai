@@ -101,13 +101,12 @@ Everything profiled for Cartesia is published on APIs.io rather than in this rep
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### AsyncAPI (3)
+#### AsyncAPI (2)
 
 Event-driven and webhook contracts.
 
 - [Cartesia Realtime WebSocket API (TTS + STT)](https://apis.io/asyncapis/cartesia-ai/cartesia-ai-asyncapi/)
 - [Cartesia Ai Webhooks](https://apis.io/asyncapis/cartesia-ai/cartesia-ai-webhooks/)
-- [/tts/websocket](https://apis.io/asyncapis/cartesia-ai/tts-websocket/)
 
 #### Event channels (2)
 
