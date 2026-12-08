@@ -101,11 +101,13 @@ Everything profiled for Cartesia is published on APIs.io rather than in this rep
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### AsyncAPI (1)
+#### AsyncAPI (3)
 
 Event-driven and webhook contracts.
 
 - [Cartesia Realtime WebSocket API (TTS + STT)](https://apis.io/asyncapis/cartesia-ai/cartesia-ai-asyncapi/)
+- [Cartesia Ai Webhooks](https://apis.io/asyncapis/cartesia-ai/cartesia-ai-webhooks/)
+- [/tts/websocket](https://apis.io/asyncapis/cartesia-ai/tts-websocket/)
 
 #### Event channels (2)
 
@@ -113,12 +115,6 @@ Individual events and webhooks the provider emits.
 
 - [/stt/websocket](https://apis.io/channels/cartesia-ai/stt-websocket/)
 - [/tts/websocket](https://apis.io/channels/cartesia-ai/tts-websocket/)
-
-#### GraphQL (1)
-
-GraphQL schemas.
-
-- [Moved to /providers/cartesia-ai/](https://apis.io/graphqls/cartesia-ai/cartesia-ai-graphql/)
 
 #### MCP servers (1)
 
@@ -130,7 +126,38 @@ Model Context Protocol servers that expose the API to agents.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Cartesia Ai Agentic Access](https://apis.io/agentic-access/cartesia-ai/cartesia-ai-agentic-access/)
+- [Cartesia Agentic Access](https://apis.io/agentic-access/cartesia-ai/cartesia-ai-agentic-access/)
+
+#### JSON Schema (20)
+
+The data models the API reads and writes.
+
+- [Agent](https://apis.io/schemas/cartesia-ai/cartesia-ai-agent/)
+- [ApiKey](https://apis.io/schemas/cartesia-ai/cartesia-ai-api-key/)
+- [Call](https://apis.io/schemas/cartesia-ai/cartesia-ai-call/)
+- [CallBatch](https://apis.io/schemas/cartesia-ai/cartesia-ai-call-batch/)
+- [Dataset](https://apis.io/schemas/cartesia-ai/cartesia-ai-dataset/)
+- [DatasetFile](https://apis.io/schemas/cartesia-ai/cartesia-ai-dataset-file/)
+- [DeleteResponse](https://apis.io/schemas/cartesia-ai/cartesia-ai-delete-response/)
+- [Deployment](https://apis.io/schemas/cartesia-ai/cartesia-ai-deployment/)
+- [Document](https://apis.io/schemas/cartesia-ai/cartesia-ai-document/)
+- [Folder](https://apis.io/schemas/cartesia-ai/cartesia-ai-folder/)
+- [GetVoicesResponse](https://apis.io/schemas/cartesia-ai/cartesia-ai-get-voices-response/)
+- [Metric](https://apis.io/schemas/cartesia-ai/cartesia-ai-metric/)
+- [PhoneNumber](https://apis.io/schemas/cartesia-ai/cartesia-ai-phone-number/)
+- [PronunciationDictionary](https://apis.io/schemas/cartesia-ai/cartesia-ai-pronunciation-dictionary/)
+- [Provider](https://apis.io/schemas/cartesia-ai/cartesia-ai-provider/)
+- [TranscriptResponse](https://apis.io/schemas/cartesia-ai/cartesia-ai-transcript-response/)
+- [TtsRequest](https://apis.io/schemas/cartesia-ai/cartesia-ai-tts-request/)
+- [VoiceChangerRequest](https://apis.io/schemas/cartesia-ai/cartesia-ai-voice-changer-request/)
+- [VoiceMetadata](https://apis.io/schemas/cartesia-ai/cartesia-ai-voice-metadata/)
+- [Webhook](https://apis.io/schemas/cartesia-ai/cartesia-ai-webhook/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Cartesia Ai Context](https://apis.io/jsonld/cartesia-ai/cartesia-ai-context/)
 
 #### Collections (23)
 
@@ -160,36 +187,38 @@ Postman and Open Collection request collections.
 - [Cartesia Agents Voices API](https://apis.io/collections/cartesia-ai/open-cartesia-ai-voices-api/)
 - [Cartesia Agents Webhooks API](https://apis.io/collections/cartesia-ai/open-cartesia-ai-webhooks-api/)
 
-#### Governance rules (1)
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [Cartesia — asyncapi rules](https://apis.io/rules/cartesia-ai/cartesia-ai-asyncapi-spectral-rules/)
+- [Cartesia API Rules](https://apis.io/rules/cartesia-ai/cartesia-ai-rules/)
 
-#### Security (2)
+#### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Cartesia Ai Authentication](https://apis.io/security/cartesia-ai/cartesia-ai-authentication/)
-- [Cartesia Ai Domain Security](https://apis.io/security/cartesia-ai/cartesia-ai-domain-security/)
+- [Cartesia Authentication](https://apis.io/security/cartesia-ai/cartesia-ai-authentication/)
+- [Cartesia Domain Security](https://apis.io/security/cartesia-ai/cartesia-ai-domain-security/)
+- [Cartesia Vulnerability Disclosure](https://apis.io/security/cartesia-ai/cartesia-ai-vulnerability-disclosure/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Cartesia Ai Plans Pricing](https://apis.io/plans/cartesia-ai/cartesia-ai-plans-pricing/)
+- [Cartesia Plans Pricing](https://apis.io/plans/cartesia-ai/cartesia-ai-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Cartesia Ai Rate Limits](https://apis.io/rate-limits/cartesia-ai/cartesia-ai-rate-limits/)
+- [Cartesia Rate Limits](https://apis.io/rate-limits/cartesia-ai/cartesia-ai-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Cartesia Ai Finops](https://apis.io/finops/cartesia-ai/cartesia-ai-finops/)
+- [Cartesia Finops](https://apis.io/finops/cartesia-ai/cartesia-ai-finops/)
 
 ## Where to find this API
 
@@ -197,26 +226,30 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://cartesia.ai/)
 - [Documentation](https://docs.cartesia.ai)
+- [Getting started](https://docs.cartesia.ai/get-started/realtime-text-to-speech-quickstart)
 - [Pricing](https://cartesia.ai/pricing)
+- [Changelog](https://docs.cartesia.ai/changelog/2026)
 - [Blog](https://cartesia.ai/blog)
-- [Terms of service](https://cartesia.ai/legal/terms-of-service)
+- [Security](https://trust.cartesia.ai)
+- [Terms of service](https://www.cartesia.ai/legal/terms)
 - [Privacy policy](https://cartesia.ai/legal/privacy-policy)
 - [GitHub](https://github.com/cartesia-ai)
+- [Status](https://status.cartesia.ai/)
 
 ## API Evangelist rating
 
-**Kin Score 37.9** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 37.0** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 75.0 |
-| Contract quality | 55.5 |
+| Contract quality | 57.5 |
 | Contract governance | 11.4 |
-| Operational transparency | 10.5 |
+| Operational transparency | 11.9 |
 | Developer ergonomics | 35.7 |
-| Access clarity | 42.1 |
+| Access clarity | 38.3 |
 
-**Agent readiness 22.9** — agent-aware
+**Agent readiness 33.6** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -226,10 +259,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | platform (partial credit) |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
-| Error Semantics | — |
-| OpenAPI Examples | — |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | derived (partial credit) |
-| Event Surface Described | derived (partial credit) |
+| Event Surface Described | verified |
 | Agent Skills | — |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -239,8 +272,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 10.5** — AI & Biometrics
+**Regulatory alignment 5.3** — AI & Biometrics
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/cartesia-ai/](https://apis.io/providers/cartesia-ai/).
 
